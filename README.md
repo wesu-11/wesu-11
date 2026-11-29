@@ -1,4 +1,4 @@
-<img src="ocean-banner.svg" alt="Ocean banner" width="100%">
+<img src="assets/ocean-banner.svg" alt="Ocean banner" width="100%">
 <b>hi! I'm Anwesha 🐈‍⬛</b>
 
 ## about me
