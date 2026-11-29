@@ -1,3 +1,4 @@
+<img src="ocean-banner.svg" alt="Ocean banner" width="100%">
 hi! Anwesha here 🐈‍⬛
 
 <!--
