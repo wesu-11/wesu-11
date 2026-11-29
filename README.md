@@ -1,9 +1,9 @@
 <img src="assets/ocean-banner.svg" alt="Ocean banner" width="100%">
-<b>hi! I'm Anwesha 🐈‍⬛</b>
+<p align='center'<b>hi, I'm Anwesha :3 </b> </p>
 
-## about me  
+## about me  <img src="assets/cat.gif" width="25" alt="cat"> 
 
-cs undergrad interested in and getting started with ml, algorithms and mlops :3
+cs undergrad interested in and getting started with ml, algorithms and mlops
 
 ## tech stack
 
@@ -15,7 +15,6 @@ cs undergrad interested in and getting started with ml, algorithms and mlops :3
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anweshaaa/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ww3eewooo)
 
- <img src="assets/cat.gif" width="100" alt="cat"> <img src="assets/patrick-patrick-star.gif" width="100" alt="pat"> <img src="assets/sunshine-and-rainbows.gif" width="150" alt="sunshine">
    
 <!--
 **wesu-11/wesu-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
