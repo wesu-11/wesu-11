@@ -1,7 +1,8 @@
 <img src="assets/ocean-banner.svg" alt="Ocean banner" width="100%">
 <b>hi! I'm Anwesha 🐈‍⬛</b>
 
-## about me
+## about me  
+<img src="assets/cat.gif" width="60" alt="cat">
 
 cs undergrad interested in and getting started with ml, algorithms and mlops :3
 
